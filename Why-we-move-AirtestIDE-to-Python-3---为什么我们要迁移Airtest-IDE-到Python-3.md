@@ -1,6 +1,6 @@
-# Why we moving AirtestIDE to Python 3
+# Why we move AirtestIDE to Python 3
 
-Recently, we moving our AirtestIDE environment from python 2 to python 3.
+Recently, we are moving our AirtestIDE environment from python 2 to python 3.
 
 Which some our users complain about it. Here we would like to talk about the reason we move to python3.
 
@@ -9,25 +9,25 @@ Which some our users complain about it. Here we would like to talk about the rea
 
 * First of all, Python 3 is strongly recommended officially.
 * The final 2.x version 2.7 release came out in mid-2010, with a statement of extended support for this end-of-life release.
-* 3.x version of python has been stable release for more than 5 years and Many other major packages have been ported to Python 3
+* 3.x version of python has been the stable release for more than 5 years and Many other major packages have been ported to Python 3
 
-The majority of develop of python it self will focus on python 3, it will become better than ever.
+The majority of develop of python itself will focus on Python 3, it will become better than ever.
 
 Python 3 has been a stable platform for development.
 
 ## The update of IDE
 
-Also, the following reason is our team's mainly consideration
+Also, the following reasons are our team's mainly consideration
 
-* More and more developer start learn python with 3.x
-* Python 2.x code can be easily port to 3.x
+* More and more developer start to learn python with 3.x
+* Python 2.x code can be easily ported to 3.x
 * Our core repo [Airtest](https://github.com/AirtestProject/Airtest) and [Poco](https://github.com/AirtestProject/Poco) is 2.x 3.x compatible
 * We would like to provide a long time, stable support for Airtest Project users. 3.x is now a good and stable platform
 
 
-As mentioned above, Python 3 is now a stable platform for develop. And many our new project is construct with Python 3.
+As mentioned above, Python 3 is now a stable platform to developers. And many of our new projects are constructed with Python 3.
 
-Our team consider it is a right time for AirtestIDE goes to Python3.
+Our team considers it is a right time for AirtestIDE goes to Python 3.
 
 Let Airtest Project go with Python 3!
 
